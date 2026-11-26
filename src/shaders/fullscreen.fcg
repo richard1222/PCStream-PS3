@@ -1,0 +1,14 @@
+/* PCStream-PS3 - fullscreen quad fragment shader (session 7).
+ *
+ * A straight 1:1 texture sample: the decoded ARGB frame,
+ * hardware-scaled to the display by the rasterizer on its way
+ * to the fullscreen quad. Compiled at build time with
+ * cgcomp -f; the binary is embedded via bin2s as
+ * fullscreen_fpo[].
+ */
+void main(float2 texcoord : TEXCOORD0,
+          uniform sampler2D srcTex,
+          out float4 oColor : COLOR0)
+{
+	oColor = tex2D(srcTex, texcoord);
+}

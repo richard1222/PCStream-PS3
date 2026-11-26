@@ -1,0 +1,13 @@
+# build outputs
+build/
+*.o
+*.d
+*.elf
+*.self
+*.pkg
+*.pkg.*
+*.map
+*.log
+
+# local source snapshots
+src/s*-backup*/

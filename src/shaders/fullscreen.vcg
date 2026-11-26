@@ -1,0 +1,15 @@
+/* PCStream-PS3 - fullscreen quad vertex shader (session 7).
+ *
+ * Positions arrive in clip space (-1..1), so there is no
+ * transform to apply: pass position and texcoord straight
+ * through. Compiled at build time with cgcomp -v; the binary
+ * is embedded via bin2s as fullscreen_vpo[].
+ */
+void main(float4 position : POSITION,
+          float2 texcoord : TEXCOORD0,
+          out float4 oPosition : POSITION,
+          out float2 oTexCoord : TEXCOORD0)
+{
+	oPosition = position;
+	oTexCoord = texcoord;
+}
